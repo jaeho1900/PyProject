@@ -1,0 +1,31 @@
+# ## 1. Intent·Slot·Dialog State
+
+# ## AI 에이전트 내부에서는 다음과 같은 순환 구조가 발생한다.
+# Input: 사용자의 자연어 입력 수신
+# Intent Classification: "무엇을 하려는 것인가?" (Intent 결정)
+# Slot Extraction: "필요한 정보가 문장에 있는가?" (Slot 추출)
+# State Update: "지금까지 모인 정보는 무엇인가?" (State 갱신)
+# Policy Decision: "다음에 무엇을 할 것인가?" (되묻기 또는 실행 결정)
+
+# ## 한 눈에 이해하는 비유 (프로그래밍 관점)
+# 사용자 발화
+#    ↓
+# Intent = 어떤 함수 호출할까?
+#    ↓
+# Slot = 함수에 넘길 인자는?
+#    ↓
+# Dialog State = 지금 몇 번째 단계지?
+
+# ## 예시: 커피 주문
+# 사용자: 아이스 아메리카노 한 잔 주세요
+
+# Intent: 무엇을 할지 결정한다.
+# order_coffee
+
+# Slot: 무엇이 필요한지 채운다.
+# ice_or_hot = ice
+# menu = americano
+# size = (미확정)
+
+# Dialog State: 지금 어디까지 왔는지 기억한다.
+# step = 2 / 4 (사이즈 질문 단계)
